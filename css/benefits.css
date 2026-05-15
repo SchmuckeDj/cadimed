@@ -1,0 +1,42 @@
+/* ─── BENEFITS ─── */
+#beneficios {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+  position: relative; overflow: hidden;
+}
+#beneficios::before {
+  content: ''; position: absolute; top: -100px; right: -100px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(0,184,217,0.15), transparent 70%);
+  border-radius: 50%;
+}
+#beneficios h2 { color: white; }
+#beneficios .section-sub { color: rgba(255,255,255,0.6); }
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  position: relative; z-index: 1;
+}
+.benefit-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(0,184,217,0.2);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  transition: background .25s, transform .25s;
+}
+.benefit-card:hover { background: rgba(0,184,217,0.1); transform: translateY(-4px); }
+.benefit-icon { font-size: 2.2rem; margin-bottom: 16px; }
+.benefit-title { color: white; font-weight: 700; font-size: 1.05rem; margin-bottom: 8px; }
+.benefit-desc { color: rgba(255,255,255,0.55); font-size: 0.88rem; line-height: 1.6; }
+
+/* ─── CTA STRIP ─── */
+.cta-strip {
+  background: linear-gradient(135deg, var(--cyan) 0%, var(--mid) 100%);
+  padding: 50px 5vw;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 24px;
+}
+.cta-strip h3 { font-family: 'DM Serif Display', serif; font-size: 1.9rem; color: white; }
+.cta-strip p { color: rgba(255,255,255,0.8); margin-top: 6px; }
+
+@media(max-width: 600px) { .cta-strip { flex-direction: column; text-align: center; } }

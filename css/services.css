@@ -1,0 +1,42 @@
+/* ─── SERVICES ─── */
+#servicios { background: var(--off); }
+.services-tabs {
+  display: flex; gap: 12px; margin-bottom: 34px; flex-wrap: wrap;
+}
+.tab-btn {
+  padding: 10px 24px; border-radius: 50px; border: 2px solid rgba(13,56,128,0.15);
+  background: transparent; font-family: 'Outfit', sans-serif; font-size: 0.9rem;
+  font-weight: 600; color: var(--gray); cursor: pointer; transition: all .2s;
+}
+.tab-btn.active { background: var(--navy); border-color: var(--navy); color: white; }
+.tab-btn:hover:not(.active) { border-color: var(--mid); color: var(--mid); }
+.tab-panel { display: none; }
+.tab-panel.active { display: grid; }
+
+.services-grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+.service-card {
+  background: var(--white);
+  border: 1px solid rgba(13,56,128,0.08);
+  border-radius: var(--radius);
+  padding: 22px 18px;
+  display: flex; align-items: center; gap: 14px;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+  cursor: default;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--cyan);
+}
+.sc-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(0,184,217,0.12), rgba(26,86,196,0.08));
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+}
+.sc-name { font-weight: 600; font-size: 0.9rem; color: var(--navy); }
+.sc-type { font-size: 0.72rem; color: var(--gray); margin-top: 2px; }

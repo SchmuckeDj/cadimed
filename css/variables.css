@@ -1,0 +1,16 @@
+/* ─── DESIGN TOKENS ─── */
+:root {
+  --navy: #0a1628;
+  --blue: #0d3880;
+  --mid: #1a56c4;
+  --cyan: #00b8d9;
+  --cyan-light: #00d4f5;
+  --white: #ffffff;
+  --off: #f4f8fd;
+  --gray: #8899aa;
+  --text: #1a2840;
+  --card-bg: #ffffff;
+  --radius: 18px;
+  --shadow: 0 8px 40px rgba(13,56,128,0.10);
+  --shadow-lg: 0 20px 60px rgba(13,56,128,0.16);
+}

@@ -1,0 +1,42 @@
+/* ─── INSURANCE ─── */
+#seguros { background: var(--off); }
+.insurers-grid {
+  display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;
+}
+.insurer-badge {
+  padding: 12px 22px;
+  background: white;
+  border: 1px solid rgba(13,56,128,0.1);
+  border-radius: 12px;
+  font-weight: 700; font-size: 0.9rem;
+  color: var(--navy);
+  transition: border-color .2s, box-shadow .2s;
+}
+.insurer-badge:hover { border-color: var(--cyan); box-shadow: 0 4px 20px rgba(0,184,217,0.15); }
+
+/* ─── TESTIMONIALS ─── */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.testimonial-card {
+  background: white;
+  border: 1px solid rgba(13,56,128,0.08);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  transition: transform .25s;
+}
+.testimonial-card:hover { transform: translateY(-4px); }
+.stars { color: #fbbf24; font-size: 1.1rem; margin-bottom: 14px; letter-spacing: 2px; }
+.testimonial-text { color: #4a5568; font-size: 0.93rem; line-height: 1.7; margin-bottom: 18px; }
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.author-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--cyan), var(--mid));
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 700; font-size: 1rem;
+}
+.author-name { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+.author-meta { font-size: 0.75rem; color: var(--gray); }

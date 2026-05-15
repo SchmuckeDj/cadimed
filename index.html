@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadimed – Casa de Diagnósticos Médicos | Calidad Médica a Precio Económico</title>
+  <meta name="description" content="Cadimed, tu Casa de Diagnósticos Médicos en Los Alcarrizos. Tomografías, radiografías, laboratorio, especialidades médicas y más. Agenda tu cita por WhatsApp. Tel: 809-375-8000." />
+  <meta name="keywords" content="diagnósticos médicos, tomografía, radiografía, laboratorio, cardiología, Los Alcarrizos, La Unión, República Dominicana, cadimed, cita médica" />
+  <meta property="og:title" content="Cadimed – Casa de Diagnósticos Médicos" />
+  <meta property="og:description" content="Calidad médica a precio económico. Tu aliado en diagnósticos médicos en Los Alcarrizos, RD." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cadimed.com.do/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d3880'/><text y='.9em' font-size='70' x='12'>🏥</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS – load order matters -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/benefits.css" />
+  <link rel="stylesheet" href="css/social-proof.css" />
+  <link rel="stylesheet" href="css/footer-contact.css" />
+
+  <!-- Schema.org SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Cadimed – Casa de Diagnósticos Médicos",
+    "description": "Centro de diagnósticos médicos con tomografía, radiografía, laboratorio, especialidades médicas y más en Los Alcarrizos, República Dominicana.",
+    "telephone": "+1-809-375-8000",
+    "url": "https://cadimed.com.do",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carr. Hato Nuevo 8",
+      "addressLocality": "La Unión, Los Alcarrizos",
+      "addressRegion": "Santo Domingo",
+      "addressCountry": "DO"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    "medicalSpecialty": [
+      "Cardiology","Radiology","Pediatrics","Gynecology",
+      "Endocrinology","Orthopedics","Urology","Pulmonology",
+      "Geriatrics","Nutrition"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ─── COMPONENTS ─── -->
+  <!-- Each section lives in its own file under /components/ -->
+
+  <!-- 1. Navbar -->
+  <!-- @include components/navbar.html -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-icon">🏥</div>
+      <div class="nav-logo-text">
+        <strong>CADIMED</strong>
+        <span>Casa de Diagnósticos</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#beneficios">Nosotros</a></li>
+      <li><a href="#seguros">Seguros</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="https://wa.me/18093758000?text=Hola%2C%20quiero%20agendar%20una%20cita" class="nav-cta" target="_blank" rel="noopener">📱 Agendar cita</a>
+    <div class="nav-hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- 2. Hero -->
+  <!-- @include components/hero.html -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Diagnósticos médicos de calidad</div>
+      <h1>Calidad médica<br>a precio <em>económico</em></h1>
+      <p class="hero-sub">Tu aliado en diagnósticos médicos. Tecnología avanzada, especialistas certificados y resultados confiables en Los Alcarrizos, RD.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/18093758000?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Cadimed" class="btn-primary" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar cita por WhatsApp
+        </a>
+        <a href="#servicios" class="btn-secondary">Ver servicios ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Especialidades</div></div>
+        <div class="stat"><div class="stat-num">12</div><div class="stat-label">Estudios</div></div>
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Seguros</div></div>
+        <div class="stat"><div class="stat-num">Lun–Sáb</div><div class="stat-label">Horario</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-title">Próximas citas disponibles</div>
+        <div class="hc-item"><div class="hc-icon">🫀</div><div class="hc-text"><strong>Cardiología</strong><span>Hoy · Cupos disponibles</span></div></div>
+        <div class="hc-item"><div class="hc-icon">🔬</div><div class="hc-text"><strong>Laboratorio</strong><span>Sin cita previa</span></div></div>
+        <div class="hc-item"><div class="hc-icon">📡</div><div class="hc-text"><strong>Tomografía</strong><span>Mañana · Espacios libres</span></div></div>
+        <div class="hc-item"><div class="hc-icon">🤰</div><div class="hc-text"><strong>Ginecología</strong><span>Esta semana</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Services -->
+  <!-- @include components/services.html -->
+  <section id="servicios">
+    <div class="text-center reveal">
+      <div class="section-label">Lo que ofrecemos</div>
+      <h2>Nuestros servicios</h2>
+      <p class="section-sub">Diagnósticos avanzados y especialidades médicas bajo un mismo techo, con tecnología de punta.</p>
+    </div>
+    <div class="services-tabs reveal">
+      <button class="tab-btn active" onclick="showTab('diagnosticos', this)">🔬 Diagnósticos y estudios</button>
+      <button class="tab-btn" onclick="showTab('especialidades', this)">🩺 Especialidades médicas</button>
+    </div>
+    <div id="tab-diagnosticos" class="tab-panel active services-grid">
+      <div class="service-card reveal"><div class="sc-icon">🧠</div><div><div class="sc-name">Tomografía</div><div class="sc-type">Diagnóstico por imagen</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">☢️</div><div><div class="sc-name">Radiografía</div><div class="sc-type">Diagnóstico por imagen</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🤱</div><div><div class="sc-name">Mamografía</div><div class="sc-type">Diagnóstico preventivo</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🦴</div><div><div class="sc-name">Densitometría ósea</div><div class="sc-type">Densidad mineral ósea</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🔊</div><div><div class="sc-name">Sonografía</div><div class="sc-type">Ultrasonido</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🩸</div><div><div class="sc-name">Doppler</div><div class="sc-type">Flujo sanguíneo</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🔬</div><div><div class="sc-name">Laboratorio</div><div class="sc-type">Análisis clínicos</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🫀</div><div><div class="sc-name">Ecocardiograma</div><div class="sc-type">Imagen cardíaca</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">📈</div><div><div class="sc-name">MAPA</div><div class="sc-type">Monitoreo de presión</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">💓</div><div><div class="sc-name">Holter</div><div class="sc-type">Monitor cardíaco</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">📊</div><div><div class="sc-name">EKG</div><div class="sc-type">Electrocardiograma</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🫁</div><div><div class="sc-name">Espirometría</div><div class="sc-type">Función pulmonar</div></div></div>
+    </div>
+    <div id="tab-especialidades" class="tab-panel services-grid">
+      <div class="service-card reveal"><div class="sc-icon">🩺</div><div><div class="sc-name">Vascular</div><div class="sc-type">Cirugía vascular</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🫀</div><div><div class="sc-name">Cardiología</div><div class="sc-type">Corazón y vasos</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🫁</div><div><div class="sc-name">Neumología</div><div class="sc-type">Sistema respiratorio</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🧬</div><div><div class="sc-name">Endocrinología</div><div class="sc-type">Hormonas y metabolismo</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🦷</div><div><div class="sc-name">Ortopedia</div><div class="sc-type">Huesos y articulaciones</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🫃</div><div><div class="sc-name">Urología</div><div class="sc-type">Sistema urinario</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">💉</div><div><div class="sc-name">Diabetología</div><div class="sc-type">Control de diabetes</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">👨‍⚕️</div><div><div class="sc-name">Internista</div><div class="sc-type">Medicina interna</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🤰</div><div><div class="sc-name">Ginecología</div><div class="sc-type">Salud femenina</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">👶</div><div><div class="sc-name">Pediatría</div><div class="sc-type">Salud infantil</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🏠</div><div><div class="sc-name">Medicina Familiar</div><div class="sc-type">Atención primaria</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">👂</div><div><div class="sc-name">Otorrino</div><div class="sc-type">Oídos, nariz y garganta</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🔪</div><div><div class="sc-name">Cirugía</div><div class="sc-type">Procedimientos quirúrgicos</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">👴</div><div><div class="sc-name">Geriatría</div><div class="sc-type">Salud del adulto mayor</div></div></div>
+      <div class="service-card reveal"><div class="sc-icon">🥗</div><div><div class="sc-name">Nutriólogo</div><div class="sc-type">Nutrición y dieta</div></div></div>
+    </div>
+  </section>
+
+  <!-- 4. Benefits -->
+  <!-- @include components/benefits.html -->
+  <section id="beneficios">
+    <div class="text-center reveal">
+      <div class="section-label" style="color:var(--cyan)">¿Por qué elegirnos?</div>
+      <h2>Tu salud, nuestra prioridad</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6)">Combinamos tecnología de vanguardia con un equipo humano excepcional.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal"><div class="benefit-icon">⚡</div><div class="benefit-title">Atención rápida</div><div class="benefit-desc">Resultados el mismo día en la mayoría de estudios. Sin largas esperas ni trámites complicados.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">🖥️</div><div class="benefit-title">Equipos modernos</div><div class="benefit-desc">Tecnología de última generación para diagnósticos precisos y confiables.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">🏆</div><div class="benefit-title">Especialistas certificados</div><div class="benefit-desc">Médicos con formación actualizada, comprometidos con tu bienestar.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">✅</div><div class="benefit-title">Resultados confiables</div><div class="benefit-desc">Control de calidad estricto en cada análisis para garantizar exactitud.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">💰</div><div class="benefit-title">Precios accesibles</div><div class="benefit-desc">Calidad médica a precios que se adaptan a tu presupuesto.</div></div>
+      <div class="benefit-card reveal"><div class="benefit-icon">🛡️</div><div class="benefit-title">Múltiples seguros</div><div class="benefit-desc">Trabajamos con los principales seguros médicos de República Dominicana.</div></div>
+    </div>
+  </section>
+
+  <!-- 5. CTA Strip 1 -->
+  <!-- @include components/cta-strips.html (variant 1) -->
+  <div class="cta-strip">
+    <div>
+      <h3>¿Listo para cuidar tu salud?</h3>
+      <p>Agenda tu cita ahora y recibe atención médica de calidad al mejor precio.</p>
+    </div>
+    <a href="https://wa.me/18093758000?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Cadimed" class="btn-white" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Consulta rápida por WhatsApp
+    </a>
+  </div>
+
+  <!-- 6. Insurance -->
+  <!-- @include components/insurance.html -->
+  <section id="seguros">
+    <div class="text-center reveal">
+      <div class="section-label">Cobertura médica</div>
+      <h2>Trabajamos con estos seguros y más</h2>
+      <p class="section-sub">Aceptamos los principales seguros médicos de República Dominicana.</p>
+    </div>
+    <div class="insurers-grid reveal">
+      <div class="insurer-badge">🏥 ARS CMD</div><div class="insurer-badge">🏥 SeNaSa</div>
+      <div class="insurer-badge">🏥 Humano</div><div class="insurer-badge">🏥 ARS Reservas</div>
+      <div class="insurer-badge">🏥 Ars Semma</div><div class="insurer-badge">🏥 ARS Primera</div>
+      <div class="insurer-badge">🏥 Mapfre Salud ARS</div><div class="insurer-badge">🏥 ARS Universal</div>
+      <div class="insurer-badge">🏥 ARS Monumental</div><div class="insurer-badge">🏥 Futuro</div>
+      <div class="insurer-badge">🏥 MetaSalud ARS</div><div class="insurer-badge">🏥 APS</div>
+      <div class="insurer-badge">🏥 Asemap</div><div class="insurer-badge">🏥 GMA</div>
+      <div class="insurer-badge">🏥 Renacer ARS</div><div class="insurer-badge">🏥 Idopril ARS</div>
+      <div class="insurer-badge">🏥 Abel González</div>
+    </div>
+  </section>
+
+  <!-- 7. Testimonials -->
+  <!-- @include components/testimonials.html -->
+  <section id="testimonios" style="background:white">
+    <div class="text-center reveal">
+      <div class="section-label">Lo que dicen nuestros pacientes</div>
+      <h2>Testimonios reales</h2>
+      <p class="section-sub">La confianza de nuestros pacientes es nuestro mayor reconocimiento.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Excelente atención desde el primer momento. Me hicieron la tomografía y tuve los resultados en el mismo día. El personal es muy profesional y amable. Totalmente recomendado."</p><div class="testimonial-author"><div class="author-avatar">MR</div><div><div class="author-name">María Rodríguez</div><div class="author-meta">Paciente · Tomografía</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Vine a hacerme el ecocardiograma y el cardiólogo fue muy detallado en la explicación. Los precios son muy accesibles. Mi seguro SeNaSa cubrió todo sin problemas."</p><div class="testimonial-author"><div class="author-avatar">JP</div><div><div class="author-name">Juan Pérez</div><div class="author-meta">Paciente · Cardiología</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Llevo tres años viniendo a Cadimed para mis chequeos anuales. Siempre encuentro disponibilidad, el lugar está muy limpio y los equipos son modernos."</p><div class="testimonial-author"><div class="author-avatar">LC</div><div><div class="author-name">Laura Castro</div><div class="author-meta">Paciente habitual</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Agendé por WhatsApp y fue súper fácil. Me atendieron puntual. El laboratorio es muy rápido, tuve mis resultados digitales en pocas horas."</p><div class="testimonial-author"><div class="author-avatar">AR</div><div><div class="author-name">Andrea Reyes</div><div class="author-meta">Paciente · Laboratorio</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"El pediatra de Cadimed es excelente con los niños. Mi hijo se sintió cómodo desde el inicio. Además el precio es muy razonable."</p><div class="testimonial-author"><div class="author-avatar">CM</div><div><div class="author-name">Carlos Morales</div><div class="author-meta">Padre de paciente · Pediatría</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Vine por una sonografía y la doctora fue muy profesional. Las instalaciones están muy bien equipadas. Me voy muy satisfecha con la atención recibida."</p><div class="testimonial-author"><div class="author-avatar">SV</div><div><div class="author-name">Sofía Vargas</div><div class="author-meta">Paciente · Sonografía</div></div></div></div>
+    </div>
+  </section>
+
+  <!-- 8. FAQ -->
+  <!-- @include components/faq.html -->
+  <section id="faq">
+    <div class="text-center reveal">
+      <div class="section-label">Preguntas frecuentes</div>
+      <h2>¿Tienes dudas?</h2>
+      <p class="section-sub">Respondemos las preguntas más comunes de nuestros pacientes.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Necesito cita previa para todos los servicios? <span class="faq-arrow">⌄</span></div><div class="faq-a">Para la mayoría de los estudios de imagen se recomienda cita previa. Sin embargo, para laboratorio y algunos estudios rápidos puedes presentarte directamente. Agenda por WhatsApp al 809-375-8000.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Aceptan mi seguro médico? <span class="faq-arrow">⌄</span></div><div class="faq-a">Trabajamos con ARS CMD, SeNaSa, Humano, ARS Reservas, ARS Primera, Mapfre Salud, ARS Universal, ARS Monumental, MetaSalud, APS y muchos más. Contáctanos para confirmar tu plan.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cuánto tiempo tardan los resultados? <span class="faq-arrow">⌄</span></div><div class="faq-a">Laboratorio básico: 2-4 horas. Radiografías y sonografías: mismo día. Tomografía: 24-48 horas para el informe del radiólogo.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cuáles son los horarios de atención? <span class="faq-arrow">⌄</span></div><div class="faq-a">Atendemos de lunes a sábado. Para horarios específicos por especialidad, contáctanos al 809-375-8000 o por WhatsApp.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cómo puedo prepararme para mis estudios? <span class="faq-arrow">⌄</span></div><div class="faq-a">La preparación varía según el estudio. Al agendar por WhatsApp, nuestro equipo te informará exactamente qué necesitas para tu estudio específico.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Están ubicados cerca del hospital Calventi? <span class="faq-arrow">⌄</span></div><div class="faq-a">Sí, estamos entre el Hospital Calventi y Los Americanos, Carr. Hato Nuevo 8, La Unión, Los Alcarrizos.</div></div>
+    </div>
+  </section>
+
+  <!-- 9. CTA Strip 2 -->
+  <div class="cta-strip" style="background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);">
+    <div><h3>Atención médica confiable</h3><p>Tu salud no puede esperar. Contáctanos ahora.</p></div>
+    <a href="tel:8093758000" class="btn-white">📞 809-375-8000</a>
+  </div>
+
+  <!-- 10. Contact + Map -->
+  <!-- @include components/contact.html -->
+  <section id="contacto">
+    <div class="reveal">
+      <div class="section-label" style="color:var(--cyan)">Encuéntranos</div>
+      <h2>Visítanos</h2>
+      <p class="section-sub">Estamos aquí para atenderte. No dudes en llamarnos o escribirnos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item"><div class="contact-icon">📍</div><div class="contact-detail"><strong>Dirección</strong><span>Carr. Hato Nuevo 8, La Unión<br>Los Alcarrizos, Santo Domingo Oeste</span></div></div>
+        <div class="contact-item"><div class="contact-icon">📞</div><div class="contact-detail"><strong>Teléfono</strong><span><a href="tel:8093758000">809-375-8000</a></span></div></div>
+        <div class="contact-item"><div class="contact-icon">💬</div><div class="contact-detail"><strong>WhatsApp</strong><span><a href="https://wa.me/18093758000" target="_blank" rel="noopener">+1 (809) 375-8000</a></span></div></div>
+        <div class="contact-item"><div class="contact-icon">🕐</div><div class="contact-detail"><strong>Horario</strong><span>Lunes a sábado</span></div></div>
+        <div class="contact-item"><div class="contact-icon">📍</div><div class="contact-detail"><strong>Referencia</strong><span>Entre el Hospital Calventi y Los Americanos</span></div></div>
+        <a href="https://wa.me/18093758000?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Cadimed" class="btn-primary" target="_blank" rel="noopener" style="margin-top:8px;display:inline-flex;width:fit-content;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar cita ahora
+        </a>
+      </div>
+      <div class="map-container reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.0000000000005!2d-69.9877778!3d18.4861111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf8a0000000001%3A0x0000000000000001!2sCarr.+Hato+Nuevo+8%2C+La+Uni%C3%B3n%2C+Los+Alcarrizos!5e0!3m2!1ses!2sdo!4v1000000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación Cadimed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Footer + WhatsApp float -->
+  <!-- @include components/footer.html -->
+  <footer>
+    <div class="footer-logo">CADIMED</div>
+    <div class="footer-tagline">Casa de Diagnósticos Médicos · Tu aliado en diagnósticos médicos</div>
+    <div class="footer-links">
+      <a href="#servicios">Servicios</a><a href="#beneficios">Nosotros</a>
+      <a href="#seguros">Seguros</a><a href="#testimonios">Testimonios</a>
+      <a href="#faq">FAQ</a><a href="#contacto">Contacto</a>
+      <a href="https://wa.me/18093758000" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="footer-copy">© 2024 Cadimed – Casa de Diagnósticos Médicos. Carr. Hato Nuevo 8, La Unión, Los Alcarrizos, RD · 809-375-8000</div>
+  </footer>
+
+  <a href="https://wa.me/18093758000?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Cadimed" class="wa-float" target="_blank" rel="noopener" aria-label="Agendar cita por WhatsApp">
+    <div class="wa-ring"></div>
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <div class="wa-tooltip">Agendar cita</div>
+  </a>
+
+  <!-- JS – deferred for performance -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
